@@ -1,0 +1,1 @@
+{"description": "The Best Meal You Ever Had \u2014 a one-line entry (make.fun bounty entry)", "license": "MIT", "main": "main.ts", "name": "u-pangg7-the-best-meal-you-ever-had-a3ac0f85", "scripts": {"start": "node main.ts"}, "type": "module", "version": "1.0.0"}
